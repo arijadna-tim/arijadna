@@ -1,0 +1,24 @@
+# rubric.example.toml
+
+[criteria.struktura]
+naziv = "Struktura i čitljivost"
+analyzers = ["ruff", "radon"]
+
+[criteria.testovi]
+naziv = "Testovi"
+analyzers = ["test_discovery", "test_smells"]
+
+[criteria.sigurnost]
+naziv = "Sigurnost"
+analyzers = ["bandit"]
+
+[criteria.oop]
+naziv = "OOP, SOLID i dizajn paterni"
+analyzers = ["oop_metrics", "patterns"]
+
+[analyzers.radon]
+max_complexity = 10
+
+[analyzers.ruff]
+# grupe koje pokrivaju drugi alati, da ne bi bilo duplikata
+ignore = ["S", "C90", "D"]
