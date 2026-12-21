@@ -1,0 +1,1 @@
+"""Bazna klasa Analyzer."""

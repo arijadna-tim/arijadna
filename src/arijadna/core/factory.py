@@ -1,0 +1,1 @@
+"""Registar i Factory analizatora."""

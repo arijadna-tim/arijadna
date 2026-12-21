@@ -1,0 +1,1 @@
+"""Učitavanje i validacija rubrike."""
